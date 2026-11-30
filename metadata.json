@@ -1,0 +1,6 @@
+{
+  "name": "APEX GRAVEL — 3D Rally Telemetry Sim",
+  "description": "Browser-based 3D rally racing simulator with 4-wheel spring-damper physics, dynamic rut degradation, velocity-triggered co-driver pace notes, procedural Web Audio, and Service Park damage repair.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
